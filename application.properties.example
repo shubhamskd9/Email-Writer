@@ -1,0 +1,9 @@
+﻿# Example application.properties file
+# Copy this to src/main/resources/application.properties and fill in your actual values
+# DO NOT commit application.properties to version control
+spring.application.name=email-writer
+server.port=8081
+# Gemini API Configuration
+# Get your API key from: https://makersuite.google.com/app/apikey
+gemini.api.url=https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent
+gemini.api.key=YOUR_GEMINI_API_KEY_HERE
